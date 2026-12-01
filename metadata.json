@@ -1,0 +1,6 @@
+{
+  "name": "RESQ AI",
+  "description": "AI-powered disaster response and rescue coordination command platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
